@@ -9,7 +9,7 @@ def hello():
     return {'message':'Pateint Management API system'}
 @app.get('/about')
 def about():
-    return {'message':'A fully functional API to your pateint records'}
+    return {'message':'A fully functional API to  your pateint records'}
 @app.get('/view')
 def view():
     data = load_data()
